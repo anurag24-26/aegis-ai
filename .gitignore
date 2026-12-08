@@ -1,0 +1,76 @@
+# ==========================================
+# 🔐 1. SECRETS & ENVIRONMENT VARIABLES (CRITICAL)
+# ==========================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.pem
+*.key
+secrets.json
+
+# ==========================================
+# 🐍 2. PYTHON & FASTAPI BACKEND
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ==========================================
+# ⚛️ 3. NODE.JS & NEXT.JS FRONTEND
+# ==========================================
+node_modules/
+.next/
+out/
+.vercel/
+.netlify/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.tsbuildinfo
+
+# ==========================================
+# 🤖 4. AI / NLP MODELS & LOCAL CACHE
+# ==========================================
+*.pt
+*.bin
+*.onnx
+*.safetensors
+models/
+.cache/
+huggingface/
+
+# ==========================================
+# 💻 5. IDE, EDITORS & OS FILES (WINDOWS/LINUX)
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# 📊 6. LOGS & TEMP TEST FILES
+# ==========================================
+*.log
+logs/
+tmp/
+temp/
